@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[92825,["/_next/static/chunks/0r8m~pgruk~h..js","/_next/static/chunks/0kx3u3u77v4~r.js"],"ClientSegmentRoot"]
+3:I[39126,["/_next/static/chunks/0r8m~pgruk~h..js","/_next/static/chunks/0kx3u3u77v4~r.js","/_next/static/chunks/0thckyw28q89t.js","/_next/static/chunks/0fto179u4c8z6.js"],"default"]
+4:I[39756,["/_next/static/chunks/0r8m~pgruk~h..js","/_next/static/chunks/0kx3u3u77v4~r.js"],"default"]
+5:I[37457,["/_next/static/chunks/0r8m~pgruk~h..js","/_next/static/chunks/0kx3u3u77v4~r.js"],"default"]
+0:{"rsc":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/0thckyw28q89t.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0fto179u4c8z6.js","async":true}]],["$","$L2",null,{"Component":"$3","slots":{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]},"serverProvidedParams":{"params":{},"promises":["$@6"]}}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"LhyU-SuExEX_bNt6pPdGz"}
+6:"$0:rsc:props:children:1:props:serverProvidedParams:params"
